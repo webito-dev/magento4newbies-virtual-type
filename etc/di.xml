@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="Webito\CarrierCode\Model\Carrier\Sda" type="Webito\VirtualTypeTest\Model\Carrier\Brt">
+        <arguments>
+            <argument name="code" xsi:type="string">sda</argument>
+            <argument name="trackingUrl" xsi:type="string"><![CDATA[https://www.poste.it/cerca/index.html#/risultati-spedizioni/<trackingNumber>]]></argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="Webito\CarrierCode\Model\Carrier\Gls" type="Webito\VirtualTypeTest\Model\Carrier\Brt">
+        <arguments>
+            <argument name="code" xsi:type="string">gls</argument>
+            <argument name="trackingUrl" xsi:type="string"><![CDATA[https://gls-group.eu/GROUP/en/parcel-tracking?match=<trackingNumber>]]></argument>
+        </arguments>
+    </virtualType>
+</config>

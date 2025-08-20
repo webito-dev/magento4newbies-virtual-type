@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <carriers>
+            <brt>
+                <active>1</active>
+                <title>BRT: Bartolini</title>
+                <name>BRT: Bartolini</name>
+                <model>Webito\VirtualTypeTest\Model\Carrier\Brt</model>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>999</sort_order>
+                <showmethod>0</showmethod>
+            </brt>
+            <sda>
+                <active>1</active>
+                <title>SDA</title>
+                <name>SDA</name>
+                <model>Webito\CarrierCode\Model\Carrier\Sda</model>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>999</sort_order>
+                <showmethod>0</showmethod>
+            </sda>
+            <gls>
+                <active>1</active>
+                <title>Gls</title>
+                <name>Gls</name>
+                <model>Webito\CarrierCode\Model\Carrier\Gls</model>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>999</sort_order>
+                <showmethod>0</showmethod>
+            </gls>
+        </carriers>
+    </default>
+</config>
